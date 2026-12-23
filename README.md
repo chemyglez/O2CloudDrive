@@ -1,3 +1,16 @@
+> [!WARNING]
+> ## Proyecto descontinuado — 23 de diciembre de 2026
+>
+> O2CloudDrive ha dejado de desarrollarse y mantenerse debido
+> a las recientes advertencias de O2 relacionadas con el uso
+> de clientes alternativos.
+>
+> Se recomienda dejar de utilizar esta aplicación y emplear
+> los clientes oficiales de O2 Cloud para evitar posibles
+> restricciones de acceso al servicio.
+>
+> [Más información](https://bandaancha.eu/articulos/o2-amenaza-bloquear-acceso-nube-10-tb-12034)
+
 # O2 Cloud Drive
 
 Aplicacion Windows en C#/.NET 8 que monta O2 Cloud como una unidad virtual con WinFsp. El modo normal inicia sesion en O2 Cloud, lista carpetas y archivos reales y permite abrir archivos mediante descarga bajo demanda. El backend simulado queda disponible con `--skip-auth` o `--simulated`.
